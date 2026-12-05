@@ -3739,7 +3739,7 @@
 		(tags "capacitor")
 		(property "Reference" "C20"
 			(at 0 -1.43 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "2cfa0a93-5f4c-42b0-a5de-8f52ff8ddd20")
 			(effects
 				(font
@@ -4701,7 +4701,7 @@
 		(tags "capacitor")
 		(property "Reference" "C22"
 			(at -0.075 1.51 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "89be6290-dd58-44c2-a923-9d71dacb2d21")
 			(effects
 				(font
