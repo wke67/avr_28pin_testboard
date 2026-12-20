@@ -14377,7 +14377,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "TestPoint"
+		(property "Value" "DTR"
 			(at 153.924 41.402 0)
 			(effects
 				(font
@@ -14386,7 +14386,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_2.0x2.0mm_Drill1.0mm"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.5x1.5mm_Drill0.7mm"
 			(at 157.48 44.45 0)
 			(effects
 				(font
