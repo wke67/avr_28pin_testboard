@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "AVR 28-Pin Test Board")
-		(date "2026-12-07")
-		(rev "2.0")
+		(date "2026-12-30")
+		(rev "2.1")
 		(comment 4 "wke67")
 	)
 	(lib_symbols
@@ -5382,6 +5382,164 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_DIP_x01"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_DIP_x01"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "1x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "dip switch"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SW?DIP?x1*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_DIP_x01_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 0.127) (xy 2.3622 1.1684)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_DIP_x01_0_1"
+				(rectangle
+					(start -3.81 2.54)
+					(end 3.81 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SW_DIP_x01_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -6721,10 +6879,28 @@
 		(uuid "7fcf5a51-c862-4a61-9fcc-9a9d8c607f0a")
 	)
 	(junction
+		(at 170.18 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7fdbc640-1844-4689-81f3-0e06fd10ab42")
+	)
+	(junction
+		(at 46.99 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "800579ce-5d4e-4236-88f4-71e263c5f584")
+	)
+	(junction
 		(at 104.14 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80310530-6a80-4eb5-89f7-9b1cc704be60")
+	)
+	(junction
+		(at 55.88 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80b69d79-c49d-4826-a15a-589a28e9bf2d")
 	)
 	(junction
 		(at 81.28 90.17)
@@ -7118,7 +7294,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 72.39) (xy 176.53 72.39)
+			(xy 165.1 72.39) (xy 170.18 72.39)
 		)
 		(stroke
 			(width 0)
@@ -8288,6 +8464,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 72.39) (xy 176.53 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e137dd4-4396-4922-94ab-6425ea05a3a0")
+	)
+	(wire
+		(pts
 			(xy 106.68 133.35) (xy 104.14 133.35)
 		)
 		(stroke
@@ -8558,6 +8744,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 76.2) (xy 170.18 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "844844d7-c0f9-4946-812b-6627f98986e0")
+	)
+	(wire
+		(pts
 			(xy 86.36 138.43) (xy 91.44 138.43)
 		)
 		(stroke
@@ -8788,7 +8984,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 90.17) (xy 72.39 90.17)
+			(xy 41.91 90.17) (xy 46.99 90.17)
 		)
 		(stroke
 			(width 0)
@@ -9148,6 +9344,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 76.2) (xy 170.18 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afbc69b8-d10e-447e-9b3b-418b5df43941")
+	)
+	(wire
+		(pts
 			(xy 193.04 53.34) (xy 194.31 53.34)
 		)
 		(stroke
@@ -9235,6 +9441,16 @@
 			(type default)
 		)
 		(uuid "b7399475-7492-4119-9fda-ee48dc2cba3c")
+	)
+	(wire
+		(pts
+			(xy 55.88 90.17) (xy 72.39 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b85a53bc-7a4a-44de-9e1d-2c56accf5ad0")
 	)
 	(wire
 		(pts
@@ -9698,6 +9914,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 90.17) (xy 55.88 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df900c69-178f-4fd3-8daa-5202760a74c9")
+	)
+	(wire
+		(pts
 			(xy 57.15 59.69) (xy 59.69 59.69)
 		)
 		(stroke
@@ -10116,6 +10342,26 @@
 		)
 		(uuid "ff3a38c7-7b17-4c7f-a674-d3f13d3aa615")
 	)
+	(label "V12"
+		(at 176.53 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1266a937-1ffc-43ad-ace6-26bc5446af24")
+	)
+	(label "EN12V"
+		(at 191.77 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b5b2933-c3d4-4cc4-bfe0-e451a844276f")
+	)
 	(label "BN"
 		(at 62.23 54.61 0)
 		(effects
@@ -10126,6 +10372,36 @@
 		)
 		(uuid "3b6b04a2-d2a3-4ce6-a1f7-8a78ad01ee32")
 	)
+	(label "V12"
+		(at 229.87 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "673f9fd6-2bfe-41e6-b4e1-e21d3b354ac9")
+	)
+	(label "EN8V"
+		(at 220.98 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7956a9d6-ba17-4216-9686-16bac8b9a96a")
+	)
+	(label "EN12V"
+		(at 180.34 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a2909976-bff0-4e65-b7a1-c010f23079d7")
+	)
 	(label "BP"
 		(at 62.23 57.15 0)
 		(effects
@@ -10135,6 +10411,16 @@
 			(justify left bottom)
 		)
 		(uuid "b26e6488-3e61-4714-b008-10a40cd47c32")
+	)
+	(label "EN8V"
+		(at 191.77 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fcd8963c-d46b-4d04-8fd6-293cad56d958")
 	)
 	(global_label "PA1"
 		(shape input)
@@ -10664,6 +10950,28 @@
 			)
 		)
 	)
+	(global_label "UPDIHV"
+		(shape input)
+		(at 176.53 156.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4258156b-915e-4a6a-8f72-e1beb8ff9bf4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 166.6504 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "TX"
 		(shape output)
 		(at 154.94 49.53 0)
@@ -11126,6 +11434,28 @@
 			)
 		)
 	)
+	(global_label "RXD1"
+		(shape input)
+		(at 189.23 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "93e36f10-46a6-4e70-affc-64b1795ac549")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 197.1742 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "GND"
 		(shape bidirectional)
 		(at 176.53 53.34 180)
@@ -11254,6 +11584,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RXD1"
+		(shape input)
+		(at 191.77 156.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a7dbd818-0132-4a20-9d53-fe83ae1d3ea1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 199.7142 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -11557,6 +11909,28 @@
 		(uuid "c67f2315-5dfb-4e7c-9e74-a7d718a52dfd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 22.6567 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape input)
+		(at 176.53 143.51 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c76b4bed-0869-4e3c-916a-55b48e163dc7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 168.6462 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12305,6 +12679,73 @@
 			(project "AVR_28Pin"
 				(path "/526ab4a9-3e4c-46f9-95c4-b791e9a64f04"
 					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 55.88 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "07b833af-08eb-4fbd-b3bc-7887130c3dee")
+		(property "Reference" "TP3"
+			(at 58.42 85.5979 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 58.42 88.1379 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Bridge_Pitch2.54mm_Drill0.7mm"
+			(at 60.96 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 55.88 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dee66243-87f3-44bf-bb2a-5e115aa3c7ed")
+		)
+		(instances
+			(project "AVR_28Pin"
+				(path "/526ab4a9-3e4c-46f9-95c4-b791e9a64f04"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -14893,7 +15334,7 @@
 		(dnp no)
 		(uuid "8532dc30-8e9d-4474-9a2b-bf95f7c4cd8f")
 		(property "Reference" "JP21"
-			(at 227.584 108.204 90)
+			(at 229.108 108.712 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14901,7 +15342,7 @@
 			)
 		)
 		(property "Value" "12/8V"
-			(at 227.076 110.49 90)
+			(at 228.092 110.998 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15555,6 +15996,82 @@
 			(project "AVR_28Pin"
 				(path "/526ab4a9-3e4c-46f9-95c4-b791e9a64f04"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_DIP_x01")
+		(at 184.15 156.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "982e9784-af07-478a-8156-db1c120c851b")
+		(property "Reference" "SW22"
+			(at 184.15 157.734 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "UPDIHV"
+			(at 193.04 159.004 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx01_Slide_Copal_CHS-01A_W5.08mm_P1.27mm_JPin"
+			(at 184.15 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 184.15 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
+			(at 184.15 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PART #" "C2921604"
+			(at 184.15 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "713e7b63-5f44-42f2-b2a2-00d0aa116202")
+		)
+		(pin "1"
+			(uuid "9ae47495-34fe-4d74-84cb-fc05a3f59742")
+		)
+		(instances
+			(project ""
+				(path "/526ab4a9-3e4c-46f9-95c4-b791e9a64f04"
+					(reference "SW22")
 					(unit 1)
 				)
 			)
@@ -16550,7 +17067,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "1k"
 			(at 26.924 151.13 0)
 			(effects
 				(font
@@ -16828,6 +17345,73 @@
 			(project "ch342"
 				(path "/526ab4a9-3e4c-46f9-95c4-b791e9a64f04"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 46.99 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1370ebc-cd76-4af1-a12e-af3eeef20f12")
+		(property "Reference" "TP2"
+			(at 49.53 85.5979 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 49.53 88.1379 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Bridge_Pitch2.54mm_Drill0.7mm"
+			(at 52.07 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 52.07 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 46.99 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c82f414b-1517-423a-a5d2-f6cc48825bcd")
+		)
+		(instances
+			(project ""
+				(path "/526ab4a9-3e4c-46f9-95c4-b791e9a64f04"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -17133,6 +17717,82 @@
 			(project "AVR_28Pin"
 				(path "/526ab4a9-3e4c-46f9-95c4-b791e9a64f04"
 					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_DIP_x01")
+		(at 184.15 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "db851d59-7e9e-4906-a6d5-f4861daf5386")
+		(property "Reference" "SW21"
+			(at 184.15 151.384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "8V"
+			(at 190.754 151.892 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx01_Slide_Copal_CHS-01A_W5.08mm_P1.27mm_JPin"
+			(at 184.15 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 184.15 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
+			(at 184.15 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB PART #" "C2921604"
+			(at 184.15 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b837456b-341d-488e-a321-1a26ae9fb51b")
+		)
+		(pin "2"
+			(uuid "d3b1da80-3aa1-497b-9da7-feb4628d8974")
+		)
+		(instances
+			(project ""
+				(path "/526ab4a9-3e4c-46f9-95c4-b791e9a64f04"
+					(reference "SW21")
 					(unit 1)
 				)
 			)
@@ -17540,6 +18200,82 @@
 			(project "AVR_28Pin"
 				(path "/526ab4a9-3e4c-46f9-95c4-b791e9a64f04"
 					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_DIP_x01")
+		(at 184.15 143.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eb60051d-03c6-489b-bc4e-7aa8ef3a4712")
+		(property "Reference" "SW20"
+			(at 184.15 145.034 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "12V"
+			(at 191.008 145.288 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx01_Slide_Copal_CHS-01A_W5.08mm_P1.27mm_JPin"
+			(at 184.15 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 184.15 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
+			(at 184.15 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C2921604"
+			(at 184.15 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "816562b2-1b6a-49e0-9673-1a24e5c264e6")
+		)
+		(pin "2"
+			(uuid "530ad5ce-a1c1-4635-8559-229f73f48547")
+		)
+		(instances
+			(project ""
+				(path "/526ab4a9-3e4c-46f9-95c4-b791e9a64f04"
+					(reference "SW20")
 					(unit 1)
 				)
 			)
